@@ -4,6 +4,8 @@ Automatically removes "thinking time" from Claude Code screen recordings by dete
 
 ## 🎬 Demo
 
+Watch the tool in action: [YouTube Demo](https://youtu.be/6tWEAYJDIsY)
+
 This tool automatically detects and removes segments where Claude is "thinking" or "processing", making your videos more engaging and concise.
 
 **Before**: Video with long pauses while Claude thinks  
@@ -22,8 +24,8 @@ This tool automatically detects and removes segments where Claude is "thinking" 
 
 1. Clone this repository:
 ```bash
-git clone https://github.com/yourusername/claude-code-video-editor.git
-cd claude-code-video-editor
+git clone https://github.com/seedprod/video-editor-for-claude-code.git
+cd video-editor-for-claude-code
 ```
 
 2. Install system dependencies:
