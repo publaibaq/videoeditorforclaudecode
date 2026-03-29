@@ -1,0 +1,5 @@
+{
+  "name": "PublAI",
+  "colors": { "primary": "#61BA5E", "primaryLight": "#7DD47A", "dark": "#1A1A1A", "background": "#0D0D0D", "text": "#FFFFFF" },
+  "fonts": { "heading": "Playfair Display, serif", "body": "Inter, sans-serif", "mono": "JetBrains Mono, monospace" }
+}
